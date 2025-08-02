@@ -1,0 +1,17 @@
+servers:
+  - id: documents
+    script: mcp_server_2.py
+    cwd: mcp_servers
+    description: "Load, search and extract within webpages, local PDFs or other documents. Web and document specialist"
+    
+  - id: websearch
+    script: mcp_server_3.py
+    cwd: mcp_servers
+    transport: stdio
+    description: "Webtools to search internet for queries and fetch content for a specific web page"
+    
+  - id: aws_s3
+    script: aws_s3_upload.py
+    cwd: mcp_servers
+    transport: stdio
+    description: "AWS S3 integration for file uploads and shareable link generation"

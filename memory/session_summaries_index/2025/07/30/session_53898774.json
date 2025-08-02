@@ -1,0 +1,85 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "session_id": "53898774",
+    "original_query": "",
+    "file_manifest": [],
+    "created_at": "2025-07-30T18:06:14.630564",
+    "status": "running",
+    "output_chain": {
+      "T001": {
+        "initial_thoughts": "The user query is empty. I need to ask the user what they want me to do in this session.",
+        "clarification_request": {
+          "message": "What would you like me to do? Please describe the task or goal you have in mind.",
+          "options": [],
+          "input_type": "text"
+        },
+        "call_self": false,
+        "cost": 0.0002205,
+        "input_tokens": 1158.0,
+        "output_tokens": 78.0,
+        "total_tokens": 1236.0
+      }
+    },
+    "validation_results": {
+      "is_valid": true,
+      "is_dag": true,
+      "cycles": [],
+      "disconnected_components": [],
+      "orphaned_nodes": [],
+      "root_nodes": [],
+      "leaf_nodes": [
+        "T001"
+      ],
+      "warnings": [],
+      "errors": []
+    }
+  },
+  "nodes": [
+    {
+      "description": "Initial Query",
+      "agent": "System",
+      "status": "completed",
+      "id": "ROOT"
+    },
+    {
+      "id": "T001",
+      "description": "Clarify the user's objective and requirements to formulate a precise goal.",
+      "agent": "ClarificationAgent",
+      "agent_prompt": "The user's request is currently empty. Can you please specify what you would like the agent to accomplish? I need a clear and specific goal to proceed.",
+      "reads": [],
+      "writes": [
+        "T001"
+      ],
+      "status": "completed",
+      "output": {
+        "initial_thoughts": "The user query is empty. I need to ask the user what they want me to do in this session.",
+        "clarification_request": {
+          "message": "What would you like me to do? Please describe the task or goal you have in mind.",
+          "options": [],
+          "input_type": "text"
+        },
+        "call_self": false,
+        "cost": 0.0002205,
+        "input_tokens": 1158.0,
+        "output_tokens": 78.0,
+        "total_tokens": 1236.0
+      },
+      "error": null,
+      "cost": 0.0,
+      "start_time": "2025-07-30T18:06:14.636856",
+      "end_time": "2025-07-30T18:06:16.158814",
+      "execution_time": 1.521958,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "execution_result": null
+    }
+  ],
+  "links": [
+    {
+      "source": "ROOT",
+      "target": "T001"
+    }
+  ]
+}
